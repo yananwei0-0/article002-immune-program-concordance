@@ -1,0 +1,4 @@
+compartment,retained_donor_groups,retained_cells,minimum_cells,median_cells,maximum_cells
+immune,62,134428,92,1665.0,11098
+malignant,62,108131,286,1375.0,7402
+stromal,55,9558,23,107.0,1581

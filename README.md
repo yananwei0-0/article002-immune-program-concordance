@@ -1,4 +1,19 @@
-# Article 002 — scientific-analysis and publication reproducibility release
+# Article 002: cross-omic correlations of tumor immune programs
+
+## Current revision: five main and six supplementary figures
+
+Use **[revision/README.md](revision/README.md)** for the current figure numbering,
+23 frozen TSVs, revised single-cell results and supplemental statistical workflows.
+The [figure runner](revision/figures/run_all_figures.py) uses those tables, not
+the older consolidated workbook. [Statistical replay](revision/statistics/README.md)
+is separate and requires prepared research inputs. Do not mix the two editions.
+
+The revision is a repository update, not a new DOI, tagged release or final manuscript.
+The previous [rc3 snapshot](https://github.com/yananwei0-0/article002-immune-program-concordance/tree/70486e8eecb2ebafbd8b05867a89a97c61ce174d)
+remains available. Root-level release metadata, manuscript, validation reports
+and figure instructions below describe **only that earlier edition**.
+
+## Historical baseline
 
 Submission release candidate: `v1.0.0-rc3` (2026-10-02)
 

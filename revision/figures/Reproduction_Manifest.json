@@ -1,0 +1,209 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "pillow": "13.0.0",
+    "python-docx": "1.2.0",
+    "pymupdf": "1.26.6",
+    "font": "DejaVu Sans"
+  },
+  "source_sha256": {
+    "Assemble_Refined_Figures.py": "f3b96606935efe8c15bf21d411e0bb2bde6a4005a7de550664c1e210579fb915",
+    "Generate_Figures_1_2.py": "4e28de5f689f476a1cd9ce04867eea35650758a7ff8ba0816e405e8757b360f0",
+    "Generate_Supplementary_Figures_S1_S5.py": "f5752e18f17de778a1c2bed396f0d9344e29e0b21760da37f5a166b58a7bcf8f",
+    "Generate_Supplementary_Figures_S2_S4.py": "8b66ead67b309cb33eb7f7026f5c090bd6f616f8cdc95164be30d0ff62897884",
+    "Supplementary_Tables/Figure_S5_Source_Resolved.tsv": "e0ef9ee843e2d583dab08ca01084483cb70541fa83ef64d576045345e445224c",
+    "Supplementary_Tables/S10_Model_Summary.tsv": "2d6c923a99e78426178ca53e16ba9a088dfa128c657b705ebb300328571b4bd3",
+    "Supplementary_Tables/S4a_FeatureSens.tsv": "a2ddbe2251e8cb5eafa6a3753b6199bf4244756469e65de67fe649a15423c082",
+    "Supplementary_Tables/S4b_Threshold1.tsv": "bf5af4f10ad64d2563195fdcc2c8acd4e28ef5519e8087be70c19b924e30d516",
+    "Supplementary_Tables/S5_ResidualContext.tsv": "58ff2c2acf91dbe824ffccb6c469e1d7eaf70e9cd3bf333c0cdee495ae5527bf",
+    "Supplementary_Tables/S6a_TCGA_Full.tsv": "cf33a7f4e74af78e676d87b0e54308580394b678c3195edacf27a170ba3de993",
+    "Supplementary_Tables/S6b_TCGA_Summary.tsv": "c5879d9482c13972df8bc8931c9c51c41765d0e8686a3ecdc67873ade98fdece",
+    "Supplementary_Tables/S6c_TCGA_Anchors.tsv": "dec0af7bccdb8f10dfc8eb008b5b8281041117f8f9e44091dcb32d6a0f657ad6",
+    "Supplementary_Tables/S6d_TCGA_Subtypes.tsv": "5859a507bf5131b562ce2d8a3ddf8e0239c32736434cb9d12577f16b6fbbdba8",
+    "Supplementary_Tables/S9_Spatial_BRCA.tsv": "44a36d05ada438589f3c8c15b2e596c184dc4fd4a091fc2aab60be52954bac94",
+    "Supplementary_Tables/S9b_Spatial_Sample_Level_Contrasts.tsv": "6e0acbf73baebdc5d49981b01830950369b34a3a40fba7c53af957617b2a1b2c",
+    "Supplementary_Tables/Source_Alias.tsv": "98f286abf007be6d4c978235b3caa9fed7ca9af77d6e059443d7c8a2ca4074c0",
+    "Supplementary_Tables/Table_Index.tsv": "f9322cfebbba7d1cc05b4ca22ea8619263e350e95066659922d49e0bb14f1d44",
+    "Supplementary_Tables/apollo_sensitivity.tsv": "9b098dd63f900643c5c3879a524ddd1b1ff126d29d8629ae083a2226044c1d84",
+    "Supplementary_Tables/gene_coverage_sensitivity.tsv": "a06f2520e03cfb8e111dbf114f12b6b54014b527aa8e6312e5c4405a9781d84f",
+    "Supplementary_Tables/heterogeneity_sensitivity.tsv": "533035ea42737ef256809753490779bc3dec4829ac0c3f091813c520c58b1a76",
+    "Supplementary_Tables/matched_layers.tsv": "61f716fdd89f5effc7c31b043c2ff69692f68144253813077fc31b57b2b51959",
+    "Supplementary_Tables/matching_sensitivity.tsv": "bc93557418e1affed5a29a33f46a49f060b4e1e938d589927216083b00c8e930",
+    "Supplementary_Tables/partial_spearman.tsv": "9b6cd4fbd566694a384ae101b29771ac2ef91615e80f2dc71dea5758050264e5",
+    "Supplementary_Tables/primary_correlations.tsv": "0b9e081b1f05a55f4adce65b64a001f26291af2d56947352a8959c64dd81eff1",
+    "Supplementary_Tables/purity_tertiles.tsv": "baf4cae7b96820e9bdf325227851d50aa6fa7e3869d523846a68677461c69f7f",
+    "Supplementary_Tables/single_cell_contrasts.tsv": "8140505ede204bff7e3ab4dc429d42be0f4ef241e981a8db8148a9b535da3a23",
+    "Supplementary_Tables/synchronized_bootstrap.tsv": "6fd73f885f0db3680aec4f382045666276265b534c0a75141f201122073a677c"
+  },
+  "figures": {
+    "Figure_1_Primary_Correlations": {
+      "tiff_sha256": "3be4ab5f4905e0aaa741e893a0cc16c8e99e2b8222436608aa75a83f6a0eee8d",
+      "tiff_size": [
+        5799,
+        5138
+      ],
+      "png_sha256": "73d2fc5292586de9e30b0e1e86b1ee7782b44c3d2b164eaa2b87d51a5e5e75ef",
+      "pdf_render_144dpi_sha256": "6285ae08f1407a761c6df74828819e085d84a850c8baeedad22db254dade9f2b",
+      "pdf_render_144dpi_size": [
+        1394,
+        1234
+      ],
+      "pdf_text_sha256": "1e25e1d8ad3212543e553ebc5128ef6d65777ee325bf776bce75f150af297480",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_2_Composition_Adjustment": {
+      "tiff_sha256": "f29eb573f88cb95bb80a203e411542c1e1fc570c5b490101e219dec3a727d4a8",
+      "tiff_size": [
+        6324,
+        5573
+      ],
+      "png_sha256": "89279e38fc8d8e3321e79566de03389fa41209ec7f5b0750da7c9a67616e3de4",
+      "pdf_render_144dpi_sha256": "6dce90f86315384078376a55f3516f341f2ebc3330e6fd29fa6087c9b011712f",
+      "pdf_render_144dpi_size": [
+        1518,
+        1338
+      ],
+      "pdf_text_sha256": "e288841aea1ba5ca17c54ab758759ff14efd2ffea9bcb38b04bd467e3fefa36b",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_3_Heterogeneity_and_Robustness": {
+      "tiff_sha256": "37c28672905b4dbd7a48f36d4e06b866736ee12911f059778cf8939ae8306b66",
+      "tiff_size": [
+        6623,
+        5853
+      ],
+      "png_sha256": "f3a419654635fe5d013a8f440cb95f4a2f896753ccbfcacfe91724f78d3f6c11",
+      "pdf_render_144dpi_sha256": "ef70694d8d0701ee7ce99a6866336bed23f5e9bba2865b2dd9d669c3dc03afd0",
+      "pdf_render_144dpi_size": [
+        1593,
+        1405
+      ],
+      "pdf_text_sha256": "00a96c90fa6ccc43d8b337faac8e99a80cf1b5c24a3259e37998a34c16bd9b75",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_4_TCGA_APOLLO": {
+      "tiff_sha256": "87ecd14ec1055a5a456d0ef93a881dfc75813d590752e479a865ce126ecda7c5",
+      "tiff_size": [
+        6933,
+        5312
+      ],
+      "png_sha256": "e3a860e4dd12ce62a057dfaef2420c9b433694be9ceffd8e8fd5c6c16b0cac71",
+      "pdf_render_144dpi_sha256": "08a29d2a718170037c77e7ccc5e78797b59c73dc81b98591b648ba00be8676de",
+      "pdf_render_144dpi_size": [
+        1665,
+        1276
+      ],
+      "pdf_text_sha256": "244cb9b37c27761c6961721c7c1fda8c3a07e36dc567d5dc0a3da4a94059976f",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_5_Compartment_Contrasts": {
+      "tiff_sha256": "44e2c65d59083869e14acc319151654bbf4a5f3b06a0d85583363daf598d9566",
+      "tiff_size": [
+        7320,
+        5846
+      ],
+      "png_sha256": "6bd39cded7e38e1545ed8d4c5680507412a02c7b80aa39739373e1b2aba39540",
+      "pdf_render_144dpi_sha256": "7dc062971fb2d89a40863723f6c2b8f2729668d465df40246d600c55eb8185f5",
+      "pdf_render_144dpi_size": [
+        1762,
+        1405
+      ],
+      "pdf_text_sha256": "6e5f02917d31fcbb63ab47ee219f23800020ae379a59285833c9a96d9ff0247e",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_S1_Coverage": {
+      "tiff_sha256": "ef6feecf77cae7351fbe89cf114b900929ea7f22b6d04875734c5cac5cf295d4",
+      "tiff_size": [
+        5822,
+        5003
+      ],
+      "png_sha256": "e3372fd9629c216d46d436b492ac879ba0d5120283e94ce0d5ca253c7f71730c",
+      "pdf_render_144dpi_sha256": "9017e64e399744927f05f00b6873802507b1a4dcf9e7928a315c78df11f03beb",
+      "pdf_render_144dpi_size": [
+        1397,
+        1201
+      ],
+      "pdf_text_sha256": "a1d44c3e2d42e10dbdc190c8f44ff43321a66719a757b6a9793e2a37deee6b5d",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_S2_Residual_Context": {
+      "tiff_sha256": "7823a8aff0b454890a8304048a403473d83293137dbb7fe9e1820339b51b61ca",
+      "tiff_size": [
+        6077,
+        3388
+      ],
+      "png_sha256": "8f81b7c561323e65118d966992380f2f465cece41c0dab1c4912a7d59496fd56",
+      "pdf_render_144dpi_sha256": "51c4faabd598db8238369aea4a74b88c3dc1f55ec3f8da53c6308abadee0de60",
+      "pdf_render_144dpi_size": [
+        1459,
+        814
+      ],
+      "pdf_text_sha256": "6b052cb2e2043e362afb77c38826e708e870770e6fa9a2a76c956a5a542d0dd3",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_S3_TCGA_Atlas": {
+      "tiff_sha256": "193c59fdea3eb58ca6dda98fd7f8b6c7fa148f30554bc2bf2d24498f0d571471",
+      "tiff_size": [
+        8669,
+        7136
+      ],
+      "png_sha256": "d6bb5d08608608da5ebeb3721091f99285103ce296e1b0f29279f4c6c8fd146c",
+      "pdf_render_144dpi_sha256": "ed23502fde0a2eb7e482b471404e1b05bd7669f11e06d3eccafdd0235a3b4853",
+      "pdf_render_144dpi_size": [
+        2082,
+        1713
+      ],
+      "pdf_text_sha256": "0d04e052c4e82e65ef135d6f2ca3442bab6ee32bf1976e083b042efcdb7ddced",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_S4_TCGA_Subtypes": {
+      "tiff_sha256": "2d01a053d01465ad646e986fd7c56a1f0acd130663809981d514b49b20a4c63f",
+      "tiff_size": [
+        5285,
+        3357
+      ],
+      "png_sha256": "5f476e562e95109a88e1a080ac80ec01220668e04382ee1cda06221e80d0dcba",
+      "pdf_render_144dpi_sha256": "7b15fcd25343d4c3a9a1b628eaeb0ab4a7f7db12154216c98a5f27f1cd593b8a",
+      "pdf_render_144dpi_size": [
+        1269,
+        806
+      ],
+      "pdf_text_sha256": "6b5ebfe838ef1f493ff72c01873ab9af25e4bcf14d37e0725ace9ca214f250d5",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_S5_Single_Cell": {
+      "tiff_sha256": "9a73279c102b35c2c99239e9ea4f9eb4b5410592e8c2590c2bb02e010ced36f6",
+      "tiff_size": [
+        8032,
+        4262
+      ],
+      "png_sha256": "1954943be2bc093b2efb6978a70a3ecfedccf65f52d83a1c59cda9ee276ed41f",
+      "pdf_render_144dpi_sha256": "decdab5e90e43ab0fddbf5da27a8e470832f5fac307db14bd2cfc69e018fe02e",
+      "pdf_render_144dpi_size": [
+        1928,
+        1023
+      ],
+      "pdf_text_sha256": "70ecb8a46a19fe2b8aad3a492751085c2236a5ac7530342363f655c1d0fbad3c",
+      "pdf_embedded_raster_images": 0
+    },
+    "Figure_S6_Scoring_Influence": {
+      "tiff_sha256": "6a23700a19a2b081f4295a62ab6233292d264b1247440164946b36ba992007a2",
+      "tiff_size": [
+        6874,
+        2913
+      ],
+      "png_sha256": "e3ffa2c88f04be569b7e572e9d0356908067eb7c6495fb7ce3d99089b74a1735",
+      "pdf_render_144dpi_sha256": "a54f015470eb095c7d6f3b6a64d44f90acdf27e47dcbfae0050823c9dda4ebad",
+      "pdf_render_144dpi_size": [
+        1650,
+        700
+      ],
+      "pdf_text_sha256": "5aafeb30865c770d002f13514bc3a07a0bb3c2ef5a633dc4aced341d513d298a",
+      "pdf_embedded_raster_images": 0
+    }
+  }
+}

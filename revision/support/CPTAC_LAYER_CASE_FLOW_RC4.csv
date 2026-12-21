@@ -1,0 +1,12 @@
+cancer,rna_selected_n,protein_selected_n,phosphoprotein_selected_n,rna_protein_matched_n,rna_phosphoprotein_matched_n,matched_layer_union_n,three_layer_intersection_n,matched_union_equals_three_layer_intersection,matched_union_current_pdc_tumor_n,matched_union_not_current_pdc_tumor_n
+brca,133,122,122,121,121,121,121,True,121,0
+ccrcc,110,103,103,103,103,103,103,True,103,0
+coad,106,97,97,96,96,96,96,True,96,0
+gbm,100,99,99,99,99,99,99,True,99,0
+hnscc,109,108,108,108,108,108,108,True,108,0
+lscc,113,108,108,108,108,108,108,True,108,0
+luad,111,106,106,106,106,106,106,True,106,0
+ov,101,83,83,82,82,82,82,True,82,0
+pdac,164,105,105,105,105,105,105,True,105,0
+ucec,104,95,95,95,95,95,95,True,95,0
+ALL,1151,1026,1026,1023,1023,1023,1023,True,1023,0

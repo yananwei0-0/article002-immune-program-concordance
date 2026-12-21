@@ -1,0 +1,4 @@
+figures/Figures/
+.venv*/
+*.pyc
+__pycache__/

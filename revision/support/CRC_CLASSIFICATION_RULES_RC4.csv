@@ -1,0 +1,5 @@
+compartment,rule
+malignant,disease=colon adenocarcinoma; PatientTypeID ends _T/_TA/_TB; ClusterTop=Epi; ClusterMidway=EpiT; ClusterFull starts Tumor 
+immune,disease=colon adenocarcinoma; PatientTypeID ends _T/_TA/_TB; ClusterTop in TNKILC/Myeloid/Plasma/B/Mast
+stromal,disease=colon adenocarcinoma; PatientTypeID ends _T/_TA/_TB; ClusterTop=Strom
+excluded,disease=normal or PatientTypeID ends _N; tumor-tissue ClusterMidway=Epi without EpiT; unmapped author categories

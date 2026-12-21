@@ -1,0 +1,11 @@
+Supplementary table	Filename	Rows	Description
+S3	primary_correlations.tsv	160	Original registry: 129 evaluable, 31 not evaluable
+S10	partial_spearman.tsv	645	Five models, model-wise and joint BH, bootstrap, M1/M4 permutation
+S11	matched_layers.tsv	150	50 same-case combinations × 3 models
+S12	purity_tertiles.tsv	480	160 registered comparisons × 3 purity strata
+S13	synchronized_bootstrap.tsv	19	Synchronized summaries and paired differences
+S14	matching_sensitivity.tsv	1120	Seven matching/standardization registries
+S15	gene_coverage_sensitivity.tsv	320	Two shared-gene schemes × 160 registered rows
+S16	heterogeneity_sensitivity.tsv	14	Original n−3 and empirical bootstrap weights
+S17 (also S7/S7b)	apollo_sensitivity.tsv	120	Original and coverage sensitivity rows; select is_ifng_9=1 for 9 IFN-gamma rows
+S18 (also S8b)	single_cell_contrasts.tsv	336	Source-specific registry; repeated denominator fields are not additive

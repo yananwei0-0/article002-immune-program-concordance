@@ -1,0 +1,160 @@
+{
+  "Figure_1_Primary_Correlations.png": {
+    "size": [
+      2126,
+      1884
+    ],
+    "reference_rgba": "d7f73a46070c34d3946def919e4425be669126ffb2d373dbf50022523409d3f8"
+  },
+  "Figure_1_Primary_Correlations.tiff": {
+    "size": [
+      5799,
+      5138
+    ],
+    "reference_rgba": "f203d07a8abb95a2a8ecc534968e93d26e8e3b035cf49940a1a15b0e7eb0635b"
+  },
+  "Figure_2_Composition_Adjustment.png": {
+    "size": [
+      2318,
+      2043
+    ],
+    "reference_rgba": "be50f6421e852621660e366b143cd725ac90dd390b819669222e7a0aed4c0c00"
+  },
+  "Figure_2_Composition_Adjustment.tiff": {
+    "size": [
+      6324,
+      5573
+    ],
+    "reference_rgba": "e9123bd3a82a65bb62c4c8806c6cd2004ba096df0941eb30b87eb3ff61cc31aa"
+  },
+  "Figure_3_Heterogeneity_and_Robustness.png": {
+    "size": [
+      2543,
+      2244
+    ],
+    "reference_rgba": "2daee9f20f5703c9af88a1c2cd6cedc8f750c9f050be0ce54ab56dd92116b874",
+    "macos_rgba": "7fcc5f43e4eb6b77abb2a9f67f74d5885cd9798c7f5155ac5f7d71cd9a882fe0",
+    "changed_pixels": 849
+  },
+  "Figure_3_Heterogeneity_and_Robustness.tiff": {
+    "size": [
+      6623,
+      5853
+    ],
+    "reference_rgba": "68585d1258ce2c44df30cf407a45a6961f39342108dad6e5208fe3cc5f4b31ca",
+    "macos_rgba": "55f263a386f003556f89aa4044291a849b6664a0dba4592866c98554361090b7",
+    "changed_pixels": 955
+  },
+  "Figure_4_TCGA_APOLLO.png": {
+    "size": [
+      2658,
+      2037
+    ],
+    "reference_rgba": "1bbb3fe89cf36eb46295019d7589cab38668994d1589592583235b43beac52c0"
+  },
+  "Figure_4_TCGA_APOLLO.tiff": {
+    "size": [
+      6933,
+      5312
+    ],
+    "reference_rgba": "245aafe5a49581fb0d2d72d3fa17d71fb1b93ae84f9e2b17488ad8f299139106"
+  },
+  "Figure_5_Compartment_Contrasts.png": {
+    "size": [
+      2815,
+      2244
+    ],
+    "reference_rgba": "a88ebf7153e2fbbfbf4c10b88e12b3ea5643e4be7e1ee9865ea25ebe214e3279"
+  },
+  "Figure_5_Compartment_Contrasts.tiff": {
+    "size": [
+      7320,
+      5846
+    ],
+    "reference_rgba": "39b21410cc3f96202309efcbde49b7d6a82a2f2130bf490adb86a330e9aa1b68"
+  },
+  "Figure_S1_Coverage.png": {
+    "size": [
+      2329,
+      2001
+    ],
+    "reference_rgba": "89b2a4e2af2da8897a999f8287c58c39c984108a7ae87d1c11b979cf94185dfa"
+  },
+  "Figure_S1_Coverage.tiff": {
+    "size": [
+      5822,
+      5003
+    ],
+    "reference_rgba": "85438e56a0be0f650c58557dfffc834c60757e8e7b6c87f8b2c97fa840a881d3"
+  },
+  "Figure_S2_Residual_Context.png": {
+    "size": [
+      2228,
+      1242
+    ],
+    "reference_rgba": "c5c00381570a1404714ff3177ede646ac3606535fa3e07fd3c6e6fcc3f1f5740"
+  },
+  "Figure_S2_Residual_Context.tiff": {
+    "size": [
+      6077,
+      3388
+    ],
+    "reference_rgba": "6dcc5db7bc38f994b5fcaa482808f5d2d6895763bf06d2381d420818ac3842e2"
+  },
+  "Figure_S3_TCGA_Atlas.png": {
+    "size": [
+      3180,
+      2617
+    ],
+    "reference_rgba": "3bf671a5eb9496d0519b2c82e7edeff915e0b2d849cf58eea9a369b6f023facf"
+  },
+  "Figure_S3_TCGA_Atlas.tiff": {
+    "size": [
+      8669,
+      7136
+    ],
+    "reference_rgba": "31afb52b234ef89b69610b37c75b474554d8b956991c7f41bf28b7d8553575d4"
+  },
+  "Figure_S4_TCGA_Subtypes.png": {
+    "size": [
+      1937,
+      1230
+    ],
+    "reference_rgba": "742db61c51e2ad320db0ff34d9649229e0d8ff0e9e92ed394c637860373c4141"
+  },
+  "Figure_S4_TCGA_Subtypes.tiff": {
+    "size": [
+      5285,
+      3357
+    ],
+    "reference_rgba": "0f30b45b3c1a9267ccb4122904429004210ebb2257dfc15a5f30c8eb83de56f0"
+  },
+  "Figure_S5_Single_Cell.png": {
+    "size": [
+      3213,
+      1704
+    ],
+    "reference_rgba": "4b3b7c354f52256b11e246b61252d17c1a5fdf440f659dc5ff3fd486a575aa0a"
+  },
+  "Figure_S5_Single_Cell.tiff": {
+    "size": [
+      8032,
+      4262
+    ],
+    "reference_rgba": "d2e7db99b18177e3bffd6c0bf463614fe461e903a44ca8b2761451b0102304cc"
+  },
+  "Figure_S6_Scoring_Influence.png": {
+    "size": [
+      2635,
+      1117
+    ],
+    "reference_rgba": "d136af99f173cbce962579178a40c6f35ef2e8ffc7f508ed5553b60000341c91"
+  },
+  "Figure_S6_Scoring_Influence.tiff": {
+    "size": [
+      6874,
+      2913
+    ],
+    "reference_rgba": "371dbb6c74d31587db1eed18de1f541ac535034b0d2d132c7e00d28978fa5988"
+  }
+}

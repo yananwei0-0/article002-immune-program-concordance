@@ -1,0 +1,13 @@
+spot_compartment,compartment_rule,n_spots,sample_id,source_id,dataset_title
+immune,spot_score_argmax,1722,CID4290,aafb780d-f52d-4285-a1f4-57376cabe1ee,CID4290
+malignant,spot_score_argmax,792,CID4290,aafb780d-f52d-4285-a1f4-57376cabe1ee,CID4290
+stromal,spot_score_argmax,147,CID4290,aafb780d-f52d-4285-a1f4-57376cabe1ee,CID4290
+immune,spot_score_argmax,394,CID44971,a6b0f655-820c-4082-98e2-42f33c2a71a7,CID44971
+malignant,spot_score_argmax,468,CID44971,a6b0f655-820c-4082-98e2-42f33c2a71a7,CID44971
+stromal,spot_score_argmax,448,CID44971,a6b0f655-820c-4082-98e2-42f33c2a71a7,CID44971
+immune,spot_score_argmax,475,CID4465,80466231-7133-4097-88ae-40cb6cce1a33,CID4465
+malignant,spot_score_argmax,457,CID4465,80466231-7133-4097-88ae-40cb6cce1a33,CID4465
+stromal,spot_score_argmax,351,CID4465,80466231-7133-4097-88ae-40cb6cce1a33,CID4465
+immune,spot_score_argmax,374,CID4535,6f0858c0-c590-4740-b022-c152e7608d66,CID4535
+malignant,spot_score_argmax,941,CID4535,6f0858c0-c590-4740-b022-c152e7608d66,CID4535
+stromal,spot_score_argmax,105,CID4535,6f0858c0-c590-4740-b022-c152e7608d66,CID4535
