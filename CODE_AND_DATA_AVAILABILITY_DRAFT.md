@@ -1,20 +1,13 @@
-# Code and data availability — controlled release draft
+# Code and data availability
 
-All datasets analyzed in this study are publicly available. Source identities, accession routes, file-level URLs retained by the executed analyses, and checksums are provided in the repository provenance directory. Raw participant-, donor-, cell-, spot-, and facility-level files are not redistributed.
+The analysis code, derived tables, figure-generation scripts and source
+documentation are available in [version 1.0.0 of the reproducibility package](https://github.com/yananwei0-0/article002-immune-program-concordance/releases/tag/v1.0.0).
+The [revision directory](revision/README.md) is the entry point for all five
+main and six supplementary figures. The [statistical replay](revision/statistics/README.md)
+uses prepared inputs from the original data providers. Upstream data are not
+redistributed; source access and preparation are not fully automated.
+See [data access](DATA_ACCESS.md) and [source information](DATA_SOURCES.md).
 
-The repository contains the scientific analysis modules required to recompute
-the principal CPTAC, TCGA, APOLLO, single-cell/3CA, and spatial result
-registries from prepared public-source matrices, together with the locked
-consolidated workbook, machine-readable table exports, and code required to
-reproduce all main and supplementary figures. Upstream molecular files are not
-redistributed, and source download and source-specific preparation are not
-fully automated.
-
-## Public-release wording
-
-Code, derived table exports, figure assets, and provenance documentation are
-available at
-<https://github.com/yananwei0-0/article002-immune-program-concordance>. The
-version used for submission is archived as GitHub Release `v1.0.0-rc3` at
-<https://github.com/yananwei0-0/article002-immune-program-concordance/releases/tag/v1.0.0-rc3>.
-No archival DOI is claimed for this submission version; one may be added later.
+The older root workbook, figure outputs and manuscript refer to the historical
+[rc3 baseline](https://github.com/yananwei0-0/article002-immune-program-concordance/releases/tag/v1.0.0-rc3).
+This software release does not assign a DOI or imply article acceptance.

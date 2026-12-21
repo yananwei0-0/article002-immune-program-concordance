@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.0 — 2026-12-21
+
+- First stable code and derived-results release. Start in `revision/`.
+- Provide 23 frozen TSV files and scripts for five main and six supplementary
+  figures, separate from the baseline workbook and legacy manuscript.
+- Add composition adjustment, synchronized case resampling, paired-layer
+  comparisons, matching, coverage, heterogeneity and RNA-standardization checks.
+- Include the revised colorectal tissue selection, source-specific single-cell
+  contrasts, APOLLO sensitivity analyses and spatial contrast reconstruction.
+- Record the statistical comparison protocol and distinguish exact raster
+  bytes from documented platform-specific decoded-pixel checks.
+- Retain the numerical inputs and analysis code of commit `938d28e` unchanged.
+
 ## 1.0.0-rc3 — 2026-10-02
 
 - Added the principal CPTAC, TCGA, APOLLO, single-cell/3CA, and spatial scientific-analysis code.

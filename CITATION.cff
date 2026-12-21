@@ -3,18 +3,18 @@ message: >-
   If you use this reproducibility package or its derived figures, cite this
   software package and the associated article when the article citation is
   available.
-title: "Article 002 scientific-analysis and publication reproducibility package"
+title: "Cross-omic correlations of tumor immune programs: analysis and figure reproduction software"
 type: software
-version: "1.0.0-rc3"
-date-released: "2026-10-02"
+version: "1.0.0"
+date-released: "2026-12-21"
 authors:
   - name: "Article 002 authors"
 repository-code: "https://github.com/yananwei0-0/article002-immune-program-concordance"
-url: "https://github.com/yananwei0-0/article002-immune-program-concordance"
+url: "https://github.com/yananwei0-0/article002-immune-program-concordance/releases/tag/v1.0.0"
 keywords:
   - cancer proteogenomics
   - CPTAC
-  - RNA-protein concordance
+  - RNA-protein rank correlation
   - reproducible research
 license:
   - MIT

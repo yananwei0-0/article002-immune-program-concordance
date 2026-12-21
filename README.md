@@ -1,6 +1,6 @@
 # Article 002: cross-omic correlations of tumor immune programs
 
-## Current revision: five main and six supplementary figures
+## [v1.0.0](https://github.com/yananwei0-0/article002-immune-program-concordance/releases/tag/v1.0.0) | 2026-12-21
 
 Use **[revision/README.md](revision/README.md)** for the current figure numbering,
 23 frozen TSVs, revised single-cell results and supplemental statistical workflows.
@@ -8,12 +8,21 @@ The [figure runner](revision/figures/run_all_figures.py) uses those tables, not
 the older consolidated workbook. [Statistical replay](revision/statistics/README.md)
 is separate and requires prepared research inputs. Do not mix the two editions.
 
-The revision is a repository update, not a new DOI, tagged release or final manuscript.
-The previous [rc3 snapshot](https://github.com/yananwei0-0/article002-immune-program-concordance/tree/70486e8eecb2ebafbd8b05867a89a97c61ce174d)
-remains available. Root-level release metadata, manuscript, validation reports
-and figure instructions below describe **only that earlier edition**.
+The stable software release reproduces **five main and six supplementary figures**
+from the included estimates. For the revised single-cell analysis, 272 of 336
+source-specific contrasts were evaluable and 129 met the donor-count and
+within-family FDR criteria. Use S18 rather than the legacy S8b.
 
-## Historical baseline
+See [citation metadata](CITATION.cff), [data access](DATA_ACCESS.md) and
+[license scope](LICENSE.md). This is a code and derived-results release,
+not a publication of the revised manuscript. No archival DOI is claimed.
+
+The previous [rc3 snapshot](https://github.com/yananwei0-0/article002-immune-program-concordance/tree/70486e8eecb2ebafbd8b05867a89a97c61ce174d)
+remains available. The old workbook, manuscript, generated figures and
+root-level validation workflow document that earlier edition only.
+
+<details>
+<summary>Historical baseline: rc3 analysis, ten-figure workflow and validation</summary>
 
 Submission release candidate: `v1.0.0-rc3` (2026-10-02)
 
@@ -132,3 +141,5 @@ exclusions in `LICENSE.md`. Upstream data are not relicensed. `CITATION.cff`
 uses a collective author label so the code release can be cited without
 publishing personal author metadata; named authors and an archival DOI may be
 added later without changing the scientific outputs.
+
+</details>

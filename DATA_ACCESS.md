@@ -1,6 +1,9 @@
 # Data access
 
-Raw participant-, donor-, cell-, spot-, and facility-level files are not redistributed in this release candidate.
+Raw participant-, donor-, cell-, spot-, and facility-level files are not redistributed.
+For v1.0.0, the [figure workflow](revision/README.md) uses included estimates.
+The [statistical workflow](revision/statistics/README.md) needs prepared inputs and
+source-specific metadata. The older root workbook does not contain the new analyses.
 
 The locked workbook and exported CSV files contain the aggregated analytical
 registries required to reproduce the publication figures. The principal

@@ -1,23 +1,22 @@
 {
-  "version": "1.0.0-rc3",
-  "release_candidate_date": "2026-10-02",
-  "technical_validation": "PASS",
-  "scientific_analysis_layer": "INCLUDED",
-  "historical_locked_table_parity": "14_OF_14_PASS",
+  "version": "1.0.0",
+  "release_date": "2026-12-21",
+  "type": "stable",
   "public_repository": "https://github.com/yananwei0-0/article002-immune-program-concordance",
-  "submission_repository_ready": true,
-  "archival_doi_required_for_submission": false,
-  "resolved_items": [
-    "principal scientific analysis code",
-    "publication figure and table code",
-    "prepared-input layout and public source locators",
-    "locked-table numerical parity gate",
-    "scoped dual license",
-    "repository URL",
-    "collective-author CITATION.cff"
-  ],
-  "nonblocking_future_metadata": [
-    "named author list",
-    "optional archived release DOI"
-  ]
+  "release_url": "https://github.com/yananwei0-0/article002-immune-program-concordance/releases/tag/v1.0.0",
+  "entrypoint": "revision/README.md",
+  "analysis_snapshot": "938d28e3f3bad242df057bfa9ab781e36c11ff21",
+  "main_figures": 5,
+  "supplementary_figures": 6,
+  "frozen_tsvs": 23,
+  "validation": {
+    "statistical_comparison_groups_passed": 14,
+    "figure_portable_passed": 11,
+    "strict_cross_platform_raster_bytes_identical": false,
+    "details": "revision/README.md"
+  },
+  "prepared_inputs_required_for_statistical_replay": true,
+  "raw_data_included": false,
+  "legacy_root_artifacts": "v1.0.0-rc3",
+  "archival_doi": null
 }
